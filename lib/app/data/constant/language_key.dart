@@ -1,0 +1,1 @@
+const String language_key = "language_key";

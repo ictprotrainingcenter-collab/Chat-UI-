@@ -34,7 +34,7 @@ class AppPages {
     ),
     GetPage(
       name: _Paths.DETAILS_PROFILE,
-      page: () =>  DetailsProfileView(),
+      page: () => DetailsProfileView(),
       binding: DetailsProfileBinding(),
     ),
   ];
