@@ -288,7 +288,11 @@ class DetailsProfileView extends StatelessWidget {
                           text: "Creliq-XPO ",
                           children: [
                             TextSpan(
-                              style: TextStyle(fontSize: 14),
+                              style: TextStyle(fontSize: 14, color: Colors.red),
+                              text: "2h ago",
+                            ),
+                            TextSpan(
+                              style: TextStyle(fontSize: 14, color: Colors.grey),
                               text: "2h ago",
                             ),
                           ],

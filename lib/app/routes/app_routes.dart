@@ -7,6 +7,7 @@ abstract class Routes {
   static const CHAT = _Paths.CHAT;
   static const PROFILE = _Paths.PROFILE;
   static const DETAILS_PROFILE = _Paths.DETAILS_PROFILE;
+  static const TEST = _Paths.TEST;
 }
 
 abstract class _Paths {
@@ -15,4 +16,5 @@ abstract class _Paths {
   static const CHAT = '/chat';
   static const PROFILE = '/profile';
   static const DETAILS_PROFILE = '/details-profile';
+  static const TEST = '/test';
 }
